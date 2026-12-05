@@ -1,8 +1,8 @@
 # Funniest Screenshot On Your Phone
 
-[![Bounty: Funniest Screenshot On Your Phone](https://img.shields.io/badge/bounty-Funniest%20Screenshot%20On%20Your%20Phone-teal)](https://make.fun/bounty/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41)
-[![make.fun](https://img.shields.io/badge/make.fun-entry-blue)](https://make.fun)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-mfnakmal-funniest-screenshot-on-your-phone-69321c41](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41.svg)](https://make.fun/bounty/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-funniest-screenshot-on-your-phone-69321c41)
+[![rank](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/HasanAsgap/funniest-screenshot-phone/rank.svg)](https://make.fun/bounty/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-funniest-screenshot-on-your-phone-69321c41)
+[![reward](https://make.fun/badge/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41/HasanAsgap/funniest-screenshot-phone/reward.svg)](https://make.fun/bounty/u-mfnakmal-funniest-screenshot-on-your-phone-69321c41?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-funniest-screenshot-on-your-phone-69321c41)
 
 A phone screenshot, drawn entirely in code: Budi means to text his girlfriend
 and instead sends *"Sayang, semalam luar biasa. Aku masih mikirin kamu."*
